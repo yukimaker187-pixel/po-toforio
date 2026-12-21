@@ -4,6 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kouya design&creative |Web・LP・Portfolio制作</title>
+<!-- ===== ここから：<head> の中、<title> の下あたりに貼る ===== -->
+<meta name="description" content="福岡・糸島の個人Web制作スタジオ「倖屋」。元組み込みエンジニアが、LP・Webサイト・ポートフォリオをテンプレートを使わず一から制作。フォーム・アニメーション・API連携まで対応し、公開後の保守もお任せいただけます。">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://kouya-creative.com/#business",
+      "name": "倖屋",
+      "alternateName": ["Kouya design&creative", "KOUYA"],
+      "url": "https://kouya-creative.com/",
+      "logo": "https://kouya-creative.com/favicon.ico",
+      "description": "福岡県糸島市を拠点に、LP・Webサイト・ポートフォリオを制作する個人Web制作スタジオ。元組み込みエンジニアが、フォーム・アニメーション・API連携まで一から実装し、公開後の保守にも対応します。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "糸島市",
+        "addressRegion": "福岡県",
+        "addressCountry": "JP"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "糸島市" },
+        { "@type": "City", "name": "福岡市" },
+        { "@type": "Country", "name": "日本" }
+      ],
+      "founder": { "@id": "https://kouya-creative.com/#person" },
+      "knowsAbout": ["LP制作", "Webサイト制作", "ポートフォリオ制作", "フロントエンド開発", "API連携", "AI検索対策"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "制作メニュー",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "LP制作" },
+            "priceSpecification": { "@type": "PriceSpecification", "minPrice": 150000, "priceCurrency": "JPY" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "Webサイト制作（5ページまで）" },
+            "priceSpecification": { "@type": "PriceSpecification", "minPrice": 250000, "priceCurrency": "JPY" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "ポートフォリオ制作" },
+            "priceSpecification": { "@type": "PriceSpecification", "minPrice": 80000, "priceCurrency": "JPY" }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@type": "Service", "name": "保守・更新プラン（月額）" },
+            "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": 5500, "priceCurrency": "JPY", "unitText": "月" }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kouya-creative.com/#person",
+      "name": "中村倖也",
+      "alternateName": "Yukiya Nakamura",
+      "jobTitle": "Design Director",
+      "worksFor": { "@id": "https://kouya-creative.com/#business" },
+      "description": "組み込みソフトウェア（C/C++）開発の経験を持つWebデザイナー・エンジニア。",
+      "url": "https://kouya-creative.com/#about"
+    }
+  ]
+}
+</script>
+<!-- ===== ここまで ===== -->
+
 <link rel="icon" type="image/png" href="./assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
